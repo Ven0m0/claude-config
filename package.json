@@ -30,7 +30,7 @@
     "agnix": "^0.62.0",
     "claude-code-lint": "^1.0.0",
     "mitata": "^1.0.34",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "^1.91.0",
     "typescript": "^7.0.2",
     "ultracite": "^8.1.1"
