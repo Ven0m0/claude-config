@@ -421,7 +421,7 @@
 
     "@typescript/typescript-win32-x64": ["@typescript/typescript-win32-x64@7.1.2", "", { "os": "win32", "cpu": "x64" }, "sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ=="],
 
-    "@yawlabs/ctxlint": ["@yawlabs/ctxlint@0.31.3", "", { "bin": { "ctxlint": "bin/ctxlint.mjs" } }, "sha512-lgYxoQTArMc/FHdKSr01+apfcCyBiN5AitOSIXApkE1D3QVBXGPkSiMHmciCq8LqqJSeKSUOyrZYejKZtfD8XA=="],
+    "@yawlabs/ctxlint": ["@yawlabs/ctxlint@0.31.4", "", { "bin": { "ctxlint": "bin/ctxlint.mjs" } }, "sha512-IX+7bxcUxoHME0B/4roxXFJm5JYdOjQgJafzYFb06xKtmTrpH8o2TJBc1YnueiVzURABuitVLtD7TVWPlLgTFA=="],
 
     "abbrev": ["abbrev@4.0.0", "", {}, "sha512-a1wflyaL0tHtJSmLSOVybYhy22vRih4eduhhrkcjgrWGnRfrZtovJ2FRjxuTtkkj47O/baf0R86QU5OuYpz8fA=="],
 
