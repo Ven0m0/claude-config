@@ -479,7 +479,7 @@
 
     "citty": ["citty@0.2.2", "", {}, "sha512-+6vJA3L98yv+IdfKGZHBNiGW5KHn22e/JwID0Strsz8h4S/csAu/OuICwxrg44k5MRiZHWIo8XXuJgQTriRP4w=="],
 
-    "claude-code-lint": ["claude-code-lint@1.1.1", "", { "dependencies": { "chalk": "^6.0.0", "commander": "^15.0.0", "diff": "^9.0.0", "glob": "^14.0.2", "ignore": "^7.0.9", "inquirer": "^14.2.2", "jiti": "^2.6.1", "js-yaml": "^5.4.2", "markdownlint": "^0.41.0", "minimatch": "^11.0.1", "ora": "^9.3.0", "prettier": "3.10.3", "smol-toml": "^1.9.1", "text-table": "^0.2.0", "zod": "^4.6.4" }, "bin": { "claudelint": "bin/claudelint" } }, "sha512-hD0UdWLsrKanOq2bgavKWr3qglcQWRbkTJ75OGK11b6MS4vdRUbrpXhR+DwCow/N1mshIyaqEtvV+gNQKm7Zww=="],
+    "claude-code-lint": ["claude-code-lint@1.1.2", "", { "dependencies": { "chalk": "^6.0.0", "commander": "^15.0.0", "diff": "^9.0.0", "glob": "^14.0.2", "ignore": "^7.0.9", "inquirer": "^14.2.2", "jiti": "^2.6.1", "js-yaml": "^5.4.2", "markdownlint": "^0.41.0", "minimatch": "^11.0.1", "ora": "^9.3.0", "prettier": "3.10.3", "smol-toml": "^1.9.1", "text-table": "^0.2.0", "zod": "^4.6.4" }, "bin": { "claudelint": "bin/claudelint" } }, "sha512-8o3yCHRWAgE+apQb6NIZAE6usaBXGGDiTbcvl3UXFu8J2Z42JVOZZgPIia4NOiY7w3HobGcxHFHfab7+RoqyKQ=="],
 
     "cli-cursor": ["cli-cursor@5.0.0", "", { "dependencies": { "restore-cursor": "^5.0.0" } }, "sha512-aCj4O5wKyszjMmDT4tZj93kxyydN/K5zPWSCe6/0AV/AA1pqe5ZBIw0a2ZfPQV7lL5/yb5HsUreJ6UFAF1tEQw=="],
 
@@ -935,7 +935,7 @@
 
     "ufo": ["ufo@1.6.4", "", {}, "sha512-JFNbkD1Svwe0KvGi8GOeLcP4kAWQ609twvCdcHxq1oSL8svv39ZuSvajcD8B+5D0eL4+s1Is2D/O6KN3qcTeRA=="],
 
-    "ultracite": ["ultracite@8.4.2", "", { "dependencies": { "@clack/prompts": "^1.9.0", "cli-truncate": "^6.2.1", "commander": "^15.1.0", "deepmerge": "^4.3.1", "empathic": "^2.1.0", "execa": "^10.2.1", "fast-glob": "^3.3.3", "find-workspaces": "^0.3.1", "jsonc-parser": "^3.3.1", "log-update": "^8.0.0", "magicast": "^0.6.0", "npm-run-path": "^6.0.0", "nypm": "^0.6.12", "resolve.exports": "^2.0.4", "semver": "^7.8.6", "string-width": "^9.0.0", "which-command": "^0.1.0", "yaml": "^2.9.1", "zod": "^4.6.7" }, "peerDependencies": { "@biomejs/biome": "^2.6.11", "eslint": "^10.9.0", "oxfmt": ">=0.71.0 <1", "oxlint": "^1.97.0", "prettier": "^3.5.3", "stylelint": "^18.0.0" }, "optionalPeers": ["@biomejs/biome", "eslint", "oxfmt", "oxlint", "prettier", "stylelint"], "bin": { "ultracite": "dist/index.js" } }, "sha512-U+5+QdENURpmp+CwNA9cojYDlIdQmnlVvU8wwCtcB1uhfglJ3aC09ohrw2aVd3RmHcm5ekp+vzfJkygOG70H/w=="],
+    "ultracite": ["ultracite@8.4.3", "", { "dependencies": { "@clack/prompts": "^1.9.0", "cli-truncate": "^6.2.1", "commander": "^15.1.0", "deepmerge": "^4.3.1", "empathic": "^2.1.0", "execa": "^10.2.1", "fast-glob": "^3.3.3", "find-workspaces": "^0.3.1", "jsonc-parser": "^3.3.1", "log-update": "^8.0.0", "magicast": "^0.6.0", "npm-run-path": "^6.0.0", "nypm": "^0.6.12", "resolve.exports": "^2.0.4", "semver": "^7.8.6", "string-width": "^9.0.0", "which-command": "^0.1.0", "yaml": "^2.9.1", "zod": "^4.6.7" }, "peerDependencies": { "@biomejs/biome": "^2.6.11", "eslint": "^10.9.0", "oxfmt": ">=0.71.0 <1", "oxlint": "^1.97.0", "prettier": "^3.5.3", "stylelint": "^18.0.0" }, "optionalPeers": ["@biomejs/biome", "eslint", "oxfmt", "oxlint", "prettier", "stylelint"], "bin": { "ultracite": "dist/index.js" } }, "sha512-b/J3VlNLB2kGyMjii39vEgc6DwJwHccMwIxGUsaiaofc8a4AUvS+hO5f+LM8kU+Mr9ob8/VbukJrxpSfoTnK/g=="],
 
     "undici": ["undici@8.14.1", "", {}, "sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ=="],
 
