@@ -250,9 +250,9 @@ wheels = [
 
 [[package]]
 name = "vulture"
-version = "2.17"
+version = "2.18"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/60/5a/4bdb4bfa3d7d0199668cf425b08fa8d8924049e00ab41a60650f15ac03e7/vulture-2.17.tar.gz", hash = "sha256:b4356e4971ee408a90dfb201cdc7d37b2147d44df81812bf87bd09f68d626864", size = 52733, upload-time = "2026-12-31T02:27:04.002Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d7/d2/f49bef61a345198e54b3e6fffc7b85936ec36bc10c06e07cd44010103609/vulture-2.18.tar.gz", hash = "sha256:988d5b6c77ecc6260ac4f344cb287358a4f3099fe058485b8c91ed9839729509", size = 62682, upload-time = "2027-01-02T10:10:21.01Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8f/86/f98f9669a0efccc47befbb7c7f554a849cbe55d2daa1034e232e402bf06c/vulture-2.17-py3-none-any.whl", hash = "sha256:46e17380ff394ab343fe052a8740a8996725860aae8a48ec0619c8bcf00e3395", size = 26589, upload-time = "2026-12-31T02:27:02.987Z" },
+    { url = "https://files.pythonhosted.org/packages/c0/ad/70f411ed754c636d747a4304871c5acc1b20e8123fcb6b5617725d537a7d/vulture-2.18-py3-none-any.whl", hash = "sha256:98307ddb3bdc67156fcd524aed763d74c7f1ca8d3972cf424274f965cdc76454", size = 30228, upload-time = "2027-01-02T10:10:20.136Z" },
 ]
