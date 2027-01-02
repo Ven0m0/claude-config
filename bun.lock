@@ -29,25 +29,25 @@
   "packages": {
     "@ai-sdk/provider": ["@ai-sdk/provider@3.0.8", "", { "dependencies": { "json-schema": "^0.4.0" } }, "sha512-oGMAgGoQdBXbZqNG0Ze56CHjDZ1IDYOwGYxYjO5KLSlz5HiNQ9udIXsPZ61VWaHGZ5XW/jyjmr6t2xz2jGVwbQ=="],
 
-    "@ast-grep/cli": ["@ast-grep/cli@0.51.4", "", { "dependencies": { "detect-libc": "2.1.2" }, "optionalDependencies": { "@ast-grep/cli-darwin-arm64": "0.51.4", "@ast-grep/cli-darwin-x64": "0.51.4", "@ast-grep/cli-linux-arm64-gnu": "0.51.4", "@ast-grep/cli-linux-arm64-musl": "0.51.4", "@ast-grep/cli-linux-x64-gnu": "0.51.4", "@ast-grep/cli-linux-x64-musl": "0.51.4", "@ast-grep/cli-win32-arm64-msvc": "0.51.4", "@ast-grep/cli-win32-ia32-msvc": "0.51.4", "@ast-grep/cli-win32-x64-msvc": "0.51.4" }, "hasInstallScript": true, "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-Jnqs7W9VJ/XjlVD5lyYdRY8hM/MwSVh4Fyq42IljTnnKdFOaadrWn4LrqnfUhwMEzgX+eOV29Yf1qHZFCSsJWg=="],
+    "@ast-grep/cli": ["@ast-grep/cli@0.51.5", "", { "dependencies": { "detect-libc": "2.1.2" }, "optionalDependencies": { "@ast-grep/cli-darwin-arm64": "0.51.5", "@ast-grep/cli-darwin-x64": "0.51.5", "@ast-grep/cli-linux-arm64-gnu": "0.51.5", "@ast-grep/cli-linux-arm64-musl": "0.51.5", "@ast-grep/cli-linux-x64-gnu": "0.51.5", "@ast-grep/cli-linux-x64-musl": "0.51.5", "@ast-grep/cli-win32-arm64-msvc": "0.51.5", "@ast-grep/cli-win32-ia32-msvc": "0.51.5", "@ast-grep/cli-win32-x64-msvc": "0.51.5" }, "hasInstallScript": true, "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-8KGKFQ+PyoXxHH4TjzQ63iQorrssHO5rVfnHLxphXp74zzwSbmgecwft0/wozB4zdyg4rmKXyQq93W5pVDVhqA=="],
 
-    "@ast-grep/cli-darwin-arm64": ["@ast-grep/cli-darwin-arm64@0.51.4", "", { "os": "darwin", "cpu": "arm64" }, "sha512-/klHzn3HzYzMj0bNNbSeeWpb9smLIrUnFY2BP6nZ3hxqIqYE49MxYmoGy4u7uB0DLQuT0Yx0pcf0spbVTGQMfg=="],
+    "@ast-grep/cli-darwin-arm64": ["@ast-grep/cli-darwin-arm64@0.51.5", "", { "os": "darwin", "cpu": "arm64", "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-p9p0U3hwUrySx+9+cFpLS+bWpLOxrE3yXYvOGoPVG27net3z00C6RrL3ISbbv/EFvrdRRavhdI0ZWFXneUak/w=="],
 
-    "@ast-grep/cli-darwin-x64": ["@ast-grep/cli-darwin-x64@0.51.4", "", { "os": "darwin", "cpu": "x64" }, "sha512-Yczr579jltRSIKEs0oyFdgYQH5bFARc+GXuYCmGcWEy9Se5Oze1PoLC7ala7YQSEdZryTXuN9NyA0YgNL6LG4w=="],
+    "@ast-grep/cli-darwin-x64": ["@ast-grep/cli-darwin-x64@0.51.5", "", { "os": "darwin", "cpu": "x64", "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-GS3F0Hte/9jsKdXbxobaO8+ryk58YVJFJF+zQ/qSQYsGdxfos+9dcdewKCkhPS8TEKEKRXGsKE0YiUZ9QNyDuA=="],
 
-    "@ast-grep/cli-linux-arm64-gnu": ["@ast-grep/cli-linux-arm64-gnu@0.51.4", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-uH7zbywaP/r9/LtDLvvEJHz1oxZcBroUbfVxF3+SNvBekDreaph8huPzabUCbwumzkc5DALOa9dEY7ojVDp61Q=="],
+    "@ast-grep/cli-linux-arm64-gnu": ["@ast-grep/cli-linux-arm64-gnu@0.51.5", "", { "os": "linux", "cpu": "arm64", "libc": "glibc", "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-XbexDc3t9tzxG3NR3ITAxFv/shVJVIiko0e6FVksMdK3/ToKdFEOx+rIs8A3Hq3qd3b1ZpZAAyplXFYELXZBDg=="],
 
-    "@ast-grep/cli-linux-arm64-musl": ["@ast-grep/cli-linux-arm64-musl@0.51.4", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-pqBQoFpwTx86l03pdX1Jv1QoiXrgNeDk7t260IpQc+oxipcCriBI61wmNdo0dXa/yZQEEbVeEFM2gtM5n1uZMQ=="],
+    "@ast-grep/cli-linux-arm64-musl": ["@ast-grep/cli-linux-arm64-musl@0.51.5", "", { "os": "linux", "cpu": "arm64", "libc": "musl", "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-QSGVuNk/Tl4vG3Q73qoxJmSRBIoBiUhrapwTHn+kl76dOQwv+woG9ppXtcMzxh1eCsd1M2zq1YDQLufGbFZtJQ=="],
 
-    "@ast-grep/cli-linux-x64-gnu": ["@ast-grep/cli-linux-x64-gnu@0.51.4", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-dWRpL4D0prxUsI8EeIl6UhycdooMkOybGPkOU2FjzSkWBWAJzUwM8zMM4j0HxaJSjsnjDQZpB5yhC2/s++eZZw=="],
+    "@ast-grep/cli-linux-x64-gnu": ["@ast-grep/cli-linux-x64-gnu@0.51.5", "", { "os": "linux", "cpu": "x64", "libc": "glibc", "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-TMMameKWE8VYvX8gnbLKLdk3//mhWfKVuWyrH5M5fB44CHqDzXYmMakS4ZiTcNADeB0YERGZUoAJmdjVh5+ZnQ=="],
 
-    "@ast-grep/cli-linux-x64-musl": ["@ast-grep/cli-linux-x64-musl@0.51.4", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-OuXd7XRgRJO0D4UEjQehDvcINVDTufpzzcl31V8xuyFJIMSWDOom8wChSjKMhiJ1QhKVSGYSKdhIfbLmVC66sg=="],
+    "@ast-grep/cli-linux-x64-musl": ["@ast-grep/cli-linux-x64-musl@0.51.5", "", { "os": "linux", "cpu": "x64", "libc": "musl", "bin": { "sg": "sg", "ast-grep": "ast-grep" } }, "sha512-msqp/2fztRjd9xyk4cFjokn/iFGt2vPbILReucApVqNUCG0XzYO3YfeC/+BwZwUObccvBXzzv19I2yjOYn0PmA=="],
 
-    "@ast-grep/cli-win32-arm64-msvc": ["@ast-grep/cli-win32-arm64-msvc@0.51.4", "", { "os": "win32", "cpu": "arm64" }, "sha512-kLgkUItG7dnF224qaMfdQgYhv7Vb8EZbmVNNY/NzYm683ZlznQyrI9vPZRPiYNrzP4gt8rGYTxuOC+DZW2QNSA=="],
+    "@ast-grep/cli-win32-arm64-msvc": ["@ast-grep/cli-win32-arm64-msvc@0.51.5", "", { "os": "win32", "cpu": "arm64", "bin": { "sg": "sg.exe", "ast-grep": "ast-grep.exe" } }, "sha512-35t9//OU0a52+AuFX3vsvI2EgmD8rYASjs3b3zMynybV2sLazAZK+mQzOZzQMUjdUIFbKDfZ9tluC2DhZXE9Kw=="],
 
-    "@ast-grep/cli-win32-ia32-msvc": ["@ast-grep/cli-win32-ia32-msvc@0.51.4", "", { "os": "win32", "cpu": "ia32" }, "sha512-mrAgQBsvxDY2hv+OT9aSgqVs62QbFnrfX9WU6riBaLydVLaoOEpOtiINL1UVwmQYUJdCK+XhSl8Th38g59lfkw=="],
+    "@ast-grep/cli-win32-ia32-msvc": ["@ast-grep/cli-win32-ia32-msvc@0.51.5", "", { "os": "win32", "cpu": "ia32", "bin": { "sg": "sg.exe", "ast-grep": "ast-grep.exe" } }, "sha512-brq26eXb0VvPyEI/lSveamt+B76KfnCRNASqV0IhecJXI+U7yYjMJHrvzXk8D4TqA4anfW1ag+Gx8x/AwJMqBw=="],
 
-    "@ast-grep/cli-win32-x64-msvc": ["@ast-grep/cli-win32-x64-msvc@0.51.4", "", { "os": "win32", "cpu": "x64" }, "sha512-knC9sUiwNvWTRNCGuJUMN0Is4Yr2c8r5nysV7T+2epex6GQFI0Bmpm/7p8N05LbzIYmkfby/DP05QdzyqCkaYA=="],
+    "@ast-grep/cli-win32-x64-msvc": ["@ast-grep/cli-win32-x64-msvc@0.51.5", "", { "os": "win32", "cpu": "x64", "bin": { "sg": "sg.exe", "ast-grep": "ast-grep.exe" } }, "sha512-i0KzfH/eUIQgog0gNN//oQoaNgllbsM+0na4yYtOHawlyhBj1SvUmucaVVMXf8mXpbE1PRiHfZSt4kMozyRSoQ=="],
 
     "@aws-crypto/crc32": ["@aws-crypto/crc32@5.2.0", "", { "dependencies": { "@aws-crypto/util": "^5.2.0", "@aws-sdk/types": "^3.222.0", "tslib": "^2.6.2" } }, "sha512-nLbCWqQNgUiwwtFsen1AdzAtvuLRsQS8rYgMuxCrdKf9kOssamGLuPwyTY9wyYblNr9+1XM8v6zoDTPPSIeANg=="],
 
